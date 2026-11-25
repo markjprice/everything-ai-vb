@@ -1,4 +1,4 @@
-> **A free bonus online-only guide for *Microsoft Copilot Visual Bible***
+> **A free bonus online-only guide for *Everything AI Visual Bible***
 
 ![Profession-Specific Prompts](Hero.png)
 
@@ -31,9 +31,9 @@
 
 # Introduction
 
-In *Microsoft Copilot Visual Bible*, *Book 1* to *Book 4* taught you how to write a good prompt for almost any task. This guide adds a layer that general prompting skill does not cover: the specific duties, risks, and rules that come with your profession.
+In *Everything AI Visual Bible*, *Book 1* to *Book 5* taught you how to write a good prompt for almost any task. This guide adds a layer that general prompting skill does not cover: the specific duties, risks, and rules that come with your profession.
 
-A lawyer, a nurse, a teacher, and a real estate agent can all ask ChatGPT to draft a letter. Only one of them needs to worry about attorney-client privilege before doing it. This guide walks through fourteen professions where using AI carries a duty or risk beyond the general advice throughout *Microsoft Copilot Visual Bible*, along with adaptable prompts for each.
+A lawyer, a nurse, a teacher, and a real estate agent can all ask an AI assistant to draft a letter. Only one of them needs to worry about attorney-client privilege before doing it. This guide walks through fourteen professions where using AI carries a duty or risk beyond the general advice throughout *Microsoft Copilot Visual Bible*, along with adaptable prompts for each.
 
 Each profession includes a United States paragraph and a United Kingdom paragraph, because those are the two regulatory systems this guide can cover in depth. If you work in a different country, or your role sits under a devolved UK regulator (Scotland and Northern Ireland often run separate legal, education, and professional-conduct systems from England and Wales), use the prompt at the end of each section to research your own local rules. Treat the US and UK paragraphs as worked examples of the kind of duty to look for, not as the only two that matter.
 
