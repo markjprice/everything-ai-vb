@@ -105,17 +105,17 @@ My author page on Goodreads: https://www.goodreads.com/author/show/14224500.Mark
 - Chapter 5.10	AI and Accessibility
 
 ## Book 6 (online bonus book) – Using AI Wisely: Safety, Ethics, and the Road Ahead ([sample files](/files/Book6/))
-- [Chapter 6.1	Privacy: What You Share and Where It Goes](ch6-1.md)
-- [Chapter 6.2	Where Your AI Lives: Data, Jurisdiction, and Sovereign AI](ch6-2.md)
-- [Chapter 6.3	Checking AI's Answers](ch6-3.md)
-- [Chapter 6.4	Deepfakes, Scams, and Synthetic Media](ch6-4.md)
-- [Chapter 6.5	Bias and Fairness](ch6-5.md)
-- [Chapter 6.6	Copyright, Ownership, and Licensing](ch6-6.md)
-- [Chapter 6.7	Honesty: Disclosing Your Use of AI](ch6-7.md)
-- [Chapter 6.8	Security: Safe Use of Agents, Plugins, and Connections](ch6-8.md)
-- [Chapter 6.9	Cost, Energy, and the Environment](ch6-9.md)
-- [Chapter 6.10	Rules and Regulation in Plain English](ch6-10.md)
-- [Chapter 6.11	Where AI Is Heading, and How to Keep Learning](ch6-11.md)
+- [Chapter 6.1	Privacy: What You Share and Where It Goes](/docs/bonus/book6/ch6-1.md)
+- [Chapter 6.2	Where Your AI Lives: Data, Jurisdiction, and Sovereign AI](/docs/bonus/book6/ch6-2.md)
+- [Chapter 6.3	Checking AI's Answers](/docs/bonus/book6/ch6-3.md)
+- [Chapter 6.4	Deepfakes, Scams, and Synthetic Media](/docs/bonus/book6/ch6-4.md)
+- [Chapter 6.5	Bias and Fairness](/docs/bonus/book6/ch6-5.md)
+- [Chapter 6.6	Copyright, Ownership, and Licensing](/docs/bonus/book6/ch6-6.md)
+- [Chapter 6.7	Honesty: Disclosing Your Use of AI](/docs/bonus/book6/ch6-7.md)
+- [Chapter 6.8	Security: Safe Use of Agents, Plugins, and Connections](/docs/bonus/book6/ch6-8.md)
+- [Chapter 6.9	Cost, Energy, and the Environment](/docs/bonus/book6/ch6-9.md)
+- [Chapter 6.10	Rules and Regulation in Plain English](/docs/bonus/book6/ch6-10.md)
+- [Chapter 6.11	Where AI Is Heading, and How to Keep Learning](/docs/bonus/book6/ch6-11.md)
 
 ## Epilogue
 
